@@ -1,2 +1,1 @@
-
-
+Redis 5.0.0单服务作缓存、MongoDB 4.0单服务作日志存储、MySQL 5.7作数据存储、MyBatis作持久层框架
